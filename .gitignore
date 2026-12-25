@@ -1,0 +1,23 @@
+# Secrets — never commit credentials
+.env
+.env.*
+*.key
+*.pem
+secrets.h
+config.h
+
+# Firmware build output
+.pio/
+build/
+*.bin
+*.elf
+
+# Dashboard
+node_modules/
+dist/
+.next/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
